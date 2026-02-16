@@ -1,0 +1,11 @@
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+node_modules/
+.env
+# ML model files
+*.pkl
+*.joblib
+models/
+backend/model/
